@@ -1,0 +1,9 @@
+export const SET_PRODUCTS = "SET_PRODUCTS";
+export const FIRSTNAME = "FIRSTNAME";
+export const LASTNAME = "LASTNAME";
+export const EMAIL = "EMAIL";
+export const BIRTH_DATE = "BIRTH_DATE";
+export const PHONE = "PHONE";
+export const GENDER = "GENDER";
+export const NATIONALITY = "NATIONALITY";
+export const MARITAL_STATUS = "MARITAL_STATUS";
